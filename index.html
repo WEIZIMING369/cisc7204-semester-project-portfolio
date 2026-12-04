@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Wei Ziming’s CISC7204 semester project portfolio on road conditions and collision severity.">
+<title>Wei Ziming | CISC7204 Semester Project</title>
+<style>
+:root{color-scheme:light;--ink:#152e2d;--muted:#485e5a;--paper:#f8f7f1;--accent:#006e63;--rule:#c9d7cd}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 system-ui,sans-serif}
+a{color:var(--accent);text-underline-offset:.19em}a:focus-visible{outline:3px solid #c88726;outline-offset:4px}
+.wrap{width:min(1040px,calc(100% - 44px));margin:auto}header{background:#173a37;color:#fff;padding:28px 0 64px}
+nav{display:flex;gap:24px;flex-wrap:wrap;margin-bottom:64px}nav a{color:#d5ede1}
+.meta{color:#a8d9c7;font-weight:650;letter-spacing:.08em;text-transform:uppercase;font-size:.86rem}
+h1,h2{font-family:Georgia,serif;line-height:1.08;margin:.35em 0}h1{font-size:clamp(2.6rem,7vw,5.3rem);max-width:850px}h2{font-size:clamp(1.9rem,4.2vw,3rem)}
+.lead{color:#e1ece7;max-width:660px;font-size:1.15rem}.byline{margin:24px 0 0;font-weight:650}
+section{padding:42px 0;border-bottom:1px solid var(--rule)}h3{margin:.1em 0 .35em;font-size:1.12rem}p{margin:.55em 0 1em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin-top:24px}
+.card{background:white;border:1px solid var(--rule);border-radius:14px;padding:22px}.card p{color:var(--muted);margin-bottom:0}
+.note{padding:16px 20px;border-left:4px solid var(--accent);background:#e9f1ea;margin-top:24px}
+.links{display:flex;gap:16px;flex-wrap:wrap;margin-top:20px}.button{color:#fff;background:var(--accent);border-radius:7px;padding:9px 15px;font-weight:650}
+footer{padding:22px 0;color:var(--muted)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <nav aria-label="Page sections"><a href="#project">Research</a><a href="#contributions">My contributions</a><a href="#evidence">Project materials</a></nav>
+  <p class="meta">CISC7204 · Class K · Team 05 · 2026–2027 Semester 1</p>
+  <h1>When the Road Is Wet and the Streets Are Crowded</h1>
+  <p class="lead">Road surface, rainfall and population density in the severity of road traffic collisions in Great Britain, 2021–2025.</p>
+  <p class="byline">Wei Ziming · Team Coordinator and Project Tracker</p>
+</div></header>
+<main class="wrap">
+  <section id="project">
+    <h2>What we investigated</h2>
+    <p>We asked whether the difference in collision severity between wet and dry roads varies across population-density groups. We used recorded injury collisions and linked the density analysis to small areas in England and Wales.</p>
+    <div class="grid">
+      <article class="card"><h3>What we measured</h3><p>KSI is the share of recorded injury collisions classified as fatal or serious. We compared that share on dry and wet or damp surfaces.</p></article>
+      <article class="card"><h3>What we found</h3><p>The wet–dry difference varied across four density groups. Accounting for road setting changed several of the estimated differences.</p></article>
+      <article class="card"><h3>What the evidence supports</h3><p>The comparisons describe severity among recorded injury collisions. Estimating risk per trip would require a measure of travel exposure.</p></article>
+    </div>
+  </section>
+  <section id="contributions">
+    <h2>What I contributed</h2>
+    <div class="grid">
+      <article class="card"><h3>Planning and coordination</h3><p>I helped organise meetings, clarify task ownership and follow up on deadlines across the two work plans.</p></article>
+      <article class="card"><h3>Video and presentation</h3><p>I worked with Liu Zihan on the introductory video, prepared speaking notes, delivered the team presentation and answered questions in the Moodle forum.</p></article>
+      <article class="card"><h3>Final report</h3><p>I drafted the report from the final notebook results and original figures. Gao Te and Wen Ziming reviewed and revised the draft.</p></article>
+    </div>
+  </section>
+  <section id="evidence">
+    <h2>Project materials</h2>
+    <p>The team repository provides the public project code and research materials. My technical demonstration walks through data sources, geographic matching, sample validation, grouped KSI calculations and interpretation of the original figures.</p>
+    <div class="links"><a class="button" href="https://github.com/MC66129/CISC7204-Class-K-Team-05-Final-Project">Open Team 05 repository</a><a class="button" href="https://youtu.be/gyfAR7ww1dQ">Watch my technical demo</a></div>
+    <p class="note">The proposal, work plans, meeting minutes, final report, project archive, final slides and individual storytelling video are available in the course materials.</p>
+  </section>
+  <section>
+    <h2>What I would improve next</h2>
+    <p>I would link each finding to the notebook section that reproduces it and make the figure captions more explicit about the analysis population and uncertainty.</p>
+  </section>
+</main>
+<footer class="wrap">Wei Ziming · CISC7204 Data Science and Data Visualization</footer>
+</body>
+</html>
