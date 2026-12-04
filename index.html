@@ -19,6 +19,9 @@ section{padding:42px 0;border-bottom:1px solid var(--rule)}h3{margin:.1em 0 .35e
 .card{background:white;border:1px solid var(--rule);border-radius:14px;padding:22px}.card p{color:var(--muted);margin-bottom:0}
 .note{padding:16px 20px;border-left:4px solid var(--accent);background:#e9f1ea;margin-top:24px}
 .links{display:flex;gap:16px;flex-wrap:wrap;margin-top:20px}.button{color:#fff;background:var(--accent);border-radius:7px;padding:9px 15px;font-weight:650}
+figure{margin:0}.chart{display:block;width:100%;height:auto;margin-bottom:16px}figcaption{color:var(--muted);font-size:.95rem}
+.figures{grid-template-columns:repeat(auto-fit,minmax(min(100%,435px),1fr))}
+.materials li{margin:.55em 0}
 footer{padding:22px 0;color:var(--muted)}
 </style>
 </head>
@@ -31,13 +34,27 @@ footer{padding:22px 0;color:var(--muted)}
   <p class="byline">Wei Ziming · Team Coordinator and Project Tracker</p>
 </div></header>
 <main class="wrap">
+  <section>
+    <h2>About me</h2>
+    <p>I’m Wei Ziming, a CISC7204 student. My project work combines Python and pandas for checking data and grouped results, Jupyter and Matplotlib for interpreting findings, and GitHub for documenting analysis and sharing evidence.</p>
+  </section>
   <section id="project">
     <h2>What we investigated</h2>
-    <p>We asked whether the difference in collision severity between wet and dry roads varies across population-density groups. We used recorded injury collisions and linked the density analysis to small areas in England and Wales.</p>
+    <p><strong>Project status: Completed.</strong> We asked whether the difference in collision severity between wet and dry roads varies across population-density groups. We used recorded injury collisions and linked the density analysis to small areas in England and Wales.</p>
     <div class="grid">
       <article class="card"><h3>What we measured</h3><p>KSI is the share of recorded injury collisions classified as fatal or serious. We compared that share on dry and wet or damp surfaces.</p></article>
       <article class="card"><h3>What we found</h3><p>The wet–dry difference varied across four density groups. Accounting for road setting changed several of the estimated differences.</p></article>
       <article class="card"><h3>What the evidence supports</h3><p>The comparisons describe severity among recorded injury collisions. Estimating risk per trip would require a measure of travel exposure.</p></article>
+    </div>
+    <div class="grid figures">
+      <figure class="card">
+        <img class="chart" src="images/fig02_surface_by_density.png" alt="Original notebook chart comparing dry and wet collision KSI percentages across four population-density quartiles.">
+        <figcaption><strong>Observed severity by road surface.</strong> The wet-minus-dry gap was −1.47 percentage points in the lowest-density quartile and +1.84 points in Q3.</figcaption>
+      </figure>
+      <figure class="card">
+        <img class="chart" src="images/fig03_adjusted_risk.png" alt="Original notebook chart showing adjusted wet-minus-dry KSI differences and confidence intervals by density quartile.">
+        <figcaption><strong>Differences after adjustment.</strong> The estimates for Q2 and Q4 changed sign. The adjusted intervals for Q2 and Q3 include zero.</figcaption>
+      </figure>
     </div>
   </section>
   <section id="contributions">
@@ -52,7 +69,12 @@ footer{padding:22px 0;color:var(--muted)}
     <h2>Project materials</h2>
     <p>The team repository provides the public project code and research materials. My technical demonstration walks through data sources, geographic matching, sample validation, grouped KSI calculations and interpretation of the original figures.</p>
     <div class="links"><a class="button" href="https://github.com/MC66129/CISC7204-Class-K-Team-05-Final-Project">Open Team 05 repository</a><a class="button" href="https://youtu.be/gyfAR7ww1dQ">Watch my technical demo</a></div>
-    <p class="note">The proposal, work plans, meeting minutes, final report, project archive, final slides and individual storytelling video are available in the course materials.</p>
+    <ul class="materials">
+      <li><a href="https://github.com/MC66129/CISC7204-Class-K-Team-05-Final-Project/blob/HEAD/notebooks/01_team05_analysis.ipynb">Final analysis notebook</a> and <a href="https://github.com/MC66129/CISC7204-Class-K-Team-05-Final-Project/blob/HEAD/requirements.txt">Python dependencies</a></li>
+      <li><a href="https://github.com/WEIZIMING369/cisc7204-semester-project-portfolio#reproduce-the-analysis">Data provenance, licensing and reproduction guide</a></li>
+      <li><a href="results/table04_surface_by_density.csv">Observed group results</a> and <a href="results/table14_risk_difference_comparison.csv">Adjusted comparison results</a></li>
+    </ul>
+    <p class="note">Course copies include the proposal, work plans, meeting minutes, final report, project archive, final slides, individual storytelling video and technical demo notebook.</p>
   </section>
   <section>
     <h2>What I would improve next</h2>
