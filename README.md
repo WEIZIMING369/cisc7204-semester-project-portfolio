@@ -28,7 +28,17 @@ Does the difference in the share of fatal or serious recorded injury collisions 
 
 ## Reproduce the analysis
 
+**Starting from a GitHub clone?** The team repository omits the raw and processed CSVs. For the exact submission data, get the final project archive through the course materials and run from its extracted root.
+
 1. Clone the [team repository](https://github.com/MC66129/CISC7204-Class-K-Team-05-Final-Project) or extract the final project archive supplied for the course. The course archive includes the original raw and processed inputs.
 2. From the extracted project root, install the team dependencies with `python -m pip install -r requirements.txt`. The [team requirements file](https://github.com/MC66129/CISC7204-Class-K-Team-05-Final-Project/blob/HEAD/requirements.txt) lists pinned package versions. Use a compatible Python environment.
 3. For a GitHub clone without the data files, run the team’s `python tools/fetch_data.py` and `python tools/fetch_lookup.py`, followed by `python tools/build_dataset.py` and `python tools/validate_data.py`. The providers may update rolling downloads. Use the course archive for the exact input snapshot.
 4. Execute `python -m analysis.run_analysis` from that root, or use Restart and Run All in `notebooks/01_team05_analysis.ipynb`. The batch command writes results under `analysis/outputs/`. Compare figures 02 and 03 and tables 04 and 14 with the outputs linked above.
+
+## Peer feedback and revision
+
+> Ziming — nice portfolio. The repo held up when I checked it: `table14` makes the crude → minimal → full shift readable in one table, and being explicit that speed/light/urban–rural may sit downstream of surface stops the adjusted numbers being read as a total effect. Only friction was reproducing it from a clone, since the CSVs are gitignored even though section 3 says the raw data are included — worth a one-line pointer to the course archive.
+
+**Change made:** Added a note at the start of the reproduction guide that directs reviewers who clone the repository to the course archive for the exact CSVs.
+
+**Commit message:** `Clarify course archive access after peer review`
